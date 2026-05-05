@@ -1,0 +1,10 @@
+# Ignorar binários e executáveis
+bin/
+*.exe
+*.o
+*.a
+*.so
+*.dll
+
+# Ignorar pastas ocultas do sistema
+.DS_Store
